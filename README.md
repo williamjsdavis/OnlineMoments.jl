@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/555072881.svg)](https://zenodo.org/badge/latestdoi/555072881)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8104832.svg)](https://doi.org/10.5281/zenodo.8104832)
 
 # OnlineMoments.jl
 Calculating conditional moments (and variance) from data streams

@@ -9,6 +9,8 @@ This package accompanies the paper:
 
 Reconstruction of Stochastic Dynamics from Large Datasets, PRE 108, 054110, Davis, William [DOI:10.1103/PhysRevE.108.054110](https://doi.org/10.1103/PhysRevE.108.054110)
 
+A Python implementation is also available: [online-moments](https://github.com/williamjsdavis/online-moments).
+
 ## Background
 
 Consider the scalar stochastic differential equation

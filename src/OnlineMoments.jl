@@ -1,7 +1,6 @@
 module OnlineMoments
 
 # using Statistics: mean
-using OnlineStats: AutoCov, fit!, autocov
 
 # Kernels
 export Epaneknikov, Boxcar
@@ -43,7 +42,7 @@ export OHBRu_turb_multiple, OKBRu_turb_multiple
 
 # Autocorrelation
 export offline_autocorr, online_autocorr
-export AutoCov
+export OnlineACF
 
 # Functions
 export add_data!

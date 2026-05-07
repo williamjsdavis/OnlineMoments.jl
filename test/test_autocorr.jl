@@ -3,10 +3,10 @@
 @testset "Autocorrelation" begin
     X_stream = stream_data(X_small)
 
-    acf = AutoCov(maximum(tau_i_range))
+    acf = OnlineACF(maximum(tau_i_range))
 
     @testset "Structs" begin
-        @test size(acf.m1) == (N_lag,)
+        @test size(acf.sum_cross) == (N_lag,)
     end
 
     for _ in 1:N_data

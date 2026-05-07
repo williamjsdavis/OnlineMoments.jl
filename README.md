@@ -1,4 +1,5 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8104832.svg)](https://doi.org/10.5281/zenodo.8104832)
+[![CI](https://github.com/williamjsdavis/OnlineMoments.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/williamjsdavis/OnlineMoments.jl/actions/workflows/CI.yml)
 
 # OnlineMoments.jl
 Calculating conditional moments (and variance) from data streams
